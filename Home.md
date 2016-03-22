@@ -1,6 +1,17 @@
 Welcome to the RESTfulAPI wiki!
 
 ## API Endpoint Documentation
-1. Returns JSON of all Cribs
-* **URL**
-  /cribs
+***Returns JSON of all Cribs***
+*  URL
+
+  `/cribs`
+
+*  Method
+
+   `GET`
+
+*   Success Response
+
+    ***Code***: 200
+
+    ***Response*** 
